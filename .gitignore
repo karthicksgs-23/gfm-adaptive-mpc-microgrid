@@ -1,0 +1,7 @@
+__pycache__/
+*.docx
+~$*
+# manuscript text is not released before publication
+code/build_chapter.py
+code/springer_doc.py
+code/crossref_check.py
